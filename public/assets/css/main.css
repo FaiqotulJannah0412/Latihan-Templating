@@ -1,0 +1,87 @@
+/* === Replace Pink (#ff6b81) with Soft Blue (#4a90e2) === */
+
+/* Hero Area */
+.hero-area {
+    background: #4a90e2;
+}
+.hero-area .hero-content .button .btn {
+    background-color: #fff;
+    color: #4a90e2;
+}
+.hero-area .hero-content .button .btn.btn-alt:hover {
+    color: #4a90e2;
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+    background-color: #4a90e2;
+}
+
+/* Navbar Sticky Active */
+.sticky .navbar .navbar-nav .nav-item a.active {
+    color: #4a90e2;
+}
+.header.sticky .button .btn {
+    background-color: #4a90e2;
+}
+
+/* Scroll Top */
+.scroll-top {
+    background: #4a90e2;
+}
+
+/* Buttons */
+.button .btn {
+    background-color: #4a90e2;
+}
+.button .btn:hover {
+    background-color: #081828;
+}
+.button .btn-alt:hover {
+    color: #4a90e2 !important;
+}
+
+/* Features Section Icon */
+.features .single-feature i {
+    background-color: #4a90e2;
+}
+
+/* Our Achievement Section */
+.our-achievement {
+    background-color: #4a90e2;
+}
+
+/* Pricing Table */
+.pricing-table .single-table .table-content .table-list li i {
+    color: #4a90e2;
+}
+.pricing-table .single-table:hover .table-head .button .btn:hover {
+    background-color: #4a90e2;
+}
+
+/* Call To Action */
+.call-action {
+    background-color: #4a90e2;
+}
+.call-action .cta-content .button .btn:hover {
+    background-color: #081828;
+}
+
+/* Preloader */
+.preloader-icon span {
+    background: #4a90e2;
+}
+
+/* Footer Hover */
+.footer .single-footer.f-link li a:hover {
+    color: #4a90e2;
+}
+.footer .single-footer.f-about .social li a:hover {
+    color: #4a90e2;
+}
+.footer .footer-newsletter .button .btn {
+    background: #4a90e2;
+}
+.footer .footer-newsletter .button .btn:hover {
+    color: #4a90e2;
+}
